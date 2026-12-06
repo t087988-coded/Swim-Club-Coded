@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# secrets and local env files
+.env*
+*.pem
+
+# personal Claude Code settings (shared launch.json stays tracked)
+.claude/settings.local.json

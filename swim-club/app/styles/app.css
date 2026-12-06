@@ -1,0 +1,45 @@
+/* App-level additions on top of the Swim Club design system (tokens.css + bundle.css). */
+
+/* Fonts come from next/font; point the design-system families at them. */
+:root {
+  --font-sans: var(--font-outfit), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-stat: var(--font-bebas), var(--font-outfit), Impact, sans-serif;
+}
+
+body { margin: 0; }
+
+/* One phone-width column; on bigger screens it floats as a framed card. */
+.app { position: relative; max-width: var(--column-max); min-height: 100dvh; margin: 0 auto; display: flex; flex-direction: column; background: var(--ground); }
+@media (min-width: 520px) {
+  body { background: var(--line); }
+  .app { box-shadow: var(--shadow-frame); }
+}
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* hero image on the gradient */
+.hero-art { display: block; height: 210px; object-fit: cover; object-position: bottom; }
+
+/* round icon buttons */
+.round:disabled { opacity: .45; cursor: not-allowed; }
+.round-teal { background: var(--teal); color: var(--on-brand); }
+.round-teal:hover:not(:disabled) { background: var(--teal-deep); }
+
+/* child stepper */
+.stepper { flex-direction: row; align-items: center; justify-content: space-between; gap: var(--space-12); }
+.stepper-text { display: flex; flex-direction: column; gap: var(--space-6); min-width: 0; }
+.stepper-text b { font-size: 17px; font-weight: 600; }
+.stepper-hint { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-6); font-size: 13px; color: var(--muted); }
+.stepper-ctrl { display: flex; align-items: center; gap: var(--space-8); flex-shrink: 0; }
+.stepper-num { min-width: 34px; text-align: center; font-family: var(--font-stat); font-size: 36px; line-height: 1; font-variant-numeric: tabular-nums; }
+
+/* chips */
+.chip-stack { display: flex; flex-direction: column; gap: var(--space-10); }
+.pill-opt { width: 100%; }
+.pill-opt:disabled { background: var(--grey-bg); cursor: not-allowed; }
+.pill-opt > span:nth-child(2) > span { display: block; }
+
+/* small pieces */
+.notice > svg { flex-shrink: 0; }
+.foot .totals { padding: 0 4px; }
+.ref { font-family: var(--font-stat); font-size: 22px; letter-spacing: .6px; }

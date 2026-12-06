@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 320 210" role="img" aria-label="A smiling child in a swim cap and goggles waving from the pool"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B7A97"></stop><stop offset=".6" stop-color="#5D9DB3"></stop><stop offset="1" stop-color="#9CC6D4"></stop></linearGradient></defs>
+    <path d="M58 46C112-4 228 4 272 54c40 46 30 118-36 136-62 17-160 12-196-34C10 118 18 82 58 46z" fill="#FFFFFF" opacity=".22"></path>
+    <circle cx="62" cy="70" r="7" fill="#FFFFFF" opacity=".55"></circle><circle cx="80" cy="48" r="4" fill="#FFFFFF" opacity=".55"></circle><circle cx="258" cy="62" r="6" fill="#FFFFFF" opacity=".55"></circle>
+    <path d="M30 150c22 0 22-10 44-10s22 10 44 10 22-10 44-10 22 10 44 10 22-10 44-10 22 10 44 10v60H30z" fill="#1D5C74" opacity=".35"></path>
+    <path d="M214 132c8-14 14-30 16-46" stroke="#F2C3A1" stroke-width="15" stroke-linecap="round" fill="none"></path>
+    <circle cx="231" cy="80" r="11" fill="#F2C3A1"></circle>
+    <circle cx="160" cy="118" r="38" fill="#F2C3A1"></circle>
+    <path d="M122 116a38 38 0 0 1 76 0z" fill="#F0622A"></path>
+    <path d="M126 104c10-4 20-6 34-6s24 2 34 6" stroke="#FFFFFF" stroke-width="4" fill="none" opacity=".6"></path>
+    <path d="M122 122h76" stroke="#14303F" stroke-width="4"></path>
+    <circle cx="146" cy="123" r="11" fill="#BFE3EE" stroke="#14303F" stroke-width="4"></circle>
+    <circle cx="174" cy="123" r="11" fill="#BFE3EE" stroke="#14303F" stroke-width="4"></circle>
+    <circle cx="143" cy="120" r="3" fill="#FFFFFF"></circle><circle cx="171" cy="120" r="3" fill="#FFFFFF"></circle>
+    <path d="M148 140q12 10 24 0" stroke="#14303F" stroke-width="4" stroke-linecap="round" fill="none"></path>
+    <circle cx="136" cy="138" r="5" fill="#F29A8A" opacity=".7"></circle><circle cx="184" cy="138" r="5" fill="#F29A8A" opacity=".7"></circle>
+    <path d="M10 160c25 0 25-11 50-11s25 11 50 11 25-11 50-11 25 11 50 11 25-11 50-11 25 11 50 11v50H10z" fill="#2B7A97"></path>
+    <path d="M40 176c12 0 12-5 24-5M210 182c12 0 12-5 24-5" stroke="#CFE5EC" stroke-width="3" stroke-linecap="round" fill="none" opacity=".7"></path>
+  </svg>

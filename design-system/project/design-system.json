@@ -1,0 +1,293 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "Icons": {
+      "files": {
+        "alert.svg": {
+          "blob": "fd632b81c8e47597a1e14805a12daae5",
+          "name": "alert.svg",
+          "size": 251,
+          "type": "image/svg+xml"
+        },
+        "back.svg": {
+          "blob": "7619ba77ad90a0c41ab12cf157592336",
+          "name": "back.svg",
+          "size": 212,
+          "type": "image/svg+xml"
+        },
+        "calendar.svg": {
+          "blob": "4eb9d21f866efb930c57ed3c9afe24e6",
+          "name": "calendar.svg",
+          "size": 265,
+          "type": "image/svg+xml"
+        },
+        "card.svg": {
+          "blob": "ac8dc1daddc427b4f36210f8edb02780",
+          "name": "card.svg",
+          "size": 259,
+          "type": "image/svg+xml"
+        },
+        "check.svg": {
+          "blob": "27c303d3593b1a4ad6910462635c174b",
+          "name": "check.svg",
+          "size": 219,
+          "type": "image/svg+xml"
+        },
+        "chevron.svg": {
+          "blob": "0914ed5cf0036f8fa5fd3e586da4fa88",
+          "name": "chevron.svg",
+          "size": 209,
+          "type": "image/svg+xml"
+        },
+        "clock.svg": {
+          "blob": "203eb003757e616583caac5628131750",
+          "name": "clock.svg",
+          "size": 237,
+          "type": "image/svg+xml"
+        },
+        "close.svg": {
+          "blob": "a4b74b4a647165682b1f3d55cadb2d14",
+          "name": "close.svg",
+          "size": 217,
+          "type": "image/svg+xml"
+        },
+        "down.svg": {
+          "blob": "27a0fa106e12d9e215534a5a773a60bd",
+          "name": "down.svg",
+          "size": 209,
+          "type": "image/svg+xml"
+        },
+        "flower.svg": {
+          "blob": "1df11ed56d5edbcd8ba74d07bef3e7f9",
+          "name": "flower.svg",
+          "size": 396,
+          "type": "image/svg+xml"
+        },
+        "gift.svg": {
+          "blob": "5ab4106914660c875a7034bbde4568a4",
+          "name": "gift.svg",
+          "size": 305,
+          "type": "image/svg+xml"
+        },
+        "kids.svg": {
+          "blob": "0bf6ccc3e64c15941481035ed1f51b99",
+          "name": "kids.svg",
+          "size": 341,
+          "type": "image/svg+xml"
+        },
+        "lanes.svg": {
+          "blob": "06c3ee1edf5f14c3f97b649b05c201c7",
+          "name": "lanes.svg",
+          "size": 235,
+          "type": "image/svg+xml"
+        },
+        "lock.svg": {
+          "blob": "aedea1c60218a548999f734501c4346b",
+          "name": "lock.svg",
+          "size": 268,
+          "type": "image/svg+xml"
+        },
+        "moon.svg": {
+          "blob": "1fc4433244453c49b31acb6d729ff47a",
+          "name": "moon.svg",
+          "size": 239,
+          "type": "image/svg+xml"
+        },
+        "next.svg": {
+          "blob": "ae4ecc57260603ef2567a5f50d856034",
+          "name": "next.svg",
+          "size": 222,
+          "type": "image/svg+xml"
+        },
+        "person.svg": {
+          "blob": "5f1d5d28eac814a1e7e570a2d990e83a",
+          "name": "person.svg",
+          "size": 260,
+          "type": "image/svg+xml"
+        },
+        "phone.svg": {
+          "blob": "99b233db9ed1048d0c0f6130f13278fd",
+          "name": "phone.svg",
+          "size": 252,
+          "type": "image/svg+xml"
+        },
+        "plus.svg": {
+          "blob": "7915d5308704885a562d9e2bf90a0280",
+          "name": "plus.svg",
+          "size": 213,
+          "type": "image/svg+xml"
+        },
+        "ruler.svg": {
+          "blob": "7e77deeffd46560046f7756b5c052770",
+          "name": "ruler.svg",
+          "size": 255,
+          "type": "image/svg+xml"
+        },
+        "snow.svg": {
+          "blob": "86aeb6346bb1d7637aa84ded0af038f0",
+          "name": "snow.svg",
+          "size": 281,
+          "type": "image/svg+xml"
+        },
+        "sun.svg": {
+          "blob": "7d5c99b1d3555cb902e328d0f5a14ad9",
+          "name": "sun.svg",
+          "size": 324,
+          "type": "image/svg+xml"
+        },
+        "sunrise.svg": {
+          "blob": "1e4db43f5b7ff336e638e0c31cb2f9eb",
+          "name": "sunrise.svg",
+          "size": 293,
+          "type": "image/svg+xml"
+        },
+        "temperature.svg": {
+          "blob": "3edf81854b6b45b399f0f6cc8a7bf608",
+          "name": "temperature.svg",
+          "size": 239,
+          "type": "image/svg+xml"
+        },
+        "timer.svg": {
+          "blob": "afb024ac72d243e7bde65e56d24575ed",
+          "name": "timer.svg",
+          "size": 244,
+          "type": "image/svg+xml"
+        },
+        "waves.svg": {
+          "blob": "d247050d6ccd288b3b09ddecf5688485",
+          "name": "waves.svg",
+          "size": 345,
+          "type": "image/svg+xml"
+        },
+        "arrow.svg": {
+          "blob": "cb436a665447e53fbbfa59dc586ec2be",
+          "name": "arrow.svg",
+          "size": 223,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Icons",
+      "order": [
+        "alert.svg",
+        "arrow.svg",
+        "back.svg",
+        "calendar.svg",
+        "card.svg",
+        "check.svg",
+        "chevron.svg",
+        "clock.svg",
+        "close.svg",
+        "down.svg",
+        "flower.svg",
+        "gift.svg",
+        "kids.svg",
+        "lanes.svg",
+        "lock.svg",
+        "moon.svg",
+        "next.svg",
+        "person.svg",
+        "phone.svg",
+        "plus.svg",
+        "ruler.svg",
+        "snow.svg",
+        "sun.svg",
+        "sunrise.svg",
+        "temperature.svg",
+        "timer.svg",
+        "waves.svg"
+      ],
+      "tile": "s"
+    },
+    "Illustrations": {
+      "files": {
+        "hero-swimmer.svg": {
+          "blob": "b220c06c578dcff4d97fc85bf56d6000",
+          "name": "hero-swimmer.svg",
+          "size": 2108,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Illustrations",
+      "order": [
+        "hero-swimmer.svg"
+      ],
+      "tile": "l"
+    },
+    "Logos": {
+      "files": {
+        "swim-club-glyph-ink.svg": {
+          "blob": "b938d01f3d0a9e90d4e536e49d01b304",
+          "name": "swim-club-glyph-ink.svg",
+          "size": 408,
+          "type": "image/svg+xml"
+        },
+        "swim-club-mark.svg": {
+          "blob": "5184be3effa75edd86fffa48daebf084",
+          "name": "swim-club-mark.svg",
+          "size": 489,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "swim-club-mark.svg",
+        "swim-club-glyph-ink.svg"
+      ],
+      "tile": "l"
+    },
+    "Mascots": {
+      "files": {
+        "dolphins.svg": {
+          "blob": "313a6691d49c14f2dda2236fe2f825f9",
+          "name": "dolphins.svg",
+          "size": 329,
+          "type": "image/svg+xml"
+        },
+        "sharks.svg": {
+          "blob": "3127b58870b32a2eb92ef5f3aec7c5ca",
+          "name": "sharks.svg",
+          "size": 421,
+          "type": "image/svg+xml"
+        },
+        "starfish.svg": {
+          "blob": "cd62566c80ca374b7768536247c5b752",
+          "name": "starfish.svg",
+          "size": 293,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Mascots",
+      "order": [
+        "starfish.svg",
+        "dolphins.svg",
+        "sharks.svg"
+      ],
+      "tile": "m"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-12-03T16:53:49Z",
+    "v": 1
+  },
+  "docs": {
+    "sections": []
+  },
+  "groups": [
+    "Logos",
+    "Mascots",
+    "Icons",
+    "Illustrations"
+  ],
+  "lastChange": {
+    "at": "2026-12-06T13:54:14Z",
+    "by": "Claude",
+    "via": "Claude Code",
+    "note": "Primary button: dropped the round arrow disc (it read as a slide-to-confirm control); label now centred with a small arrow. Added Icons/arrow.svg."
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "SwimClub",
+  "sections": {},
+  "title": "Swim Club"
+}
